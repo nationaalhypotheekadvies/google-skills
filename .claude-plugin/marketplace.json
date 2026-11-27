@@ -1,26 +1,13 @@
 {
   "name": "google-skills",
-  "owner": {
-    "name": "Nationaal Hypotheek Advies"
-  },
-  "metadata": {
-    "version": "0.1.0",
-    "description": "Kopie van github.com/google/skills met een eigen plugin voor de officiele Google BigQuery-skills."
-  },
+  "owner": {"name": "Nationaal Hypotheek Advies"},
+  "metadata": {"version": "0.2.0", "description": "Kopie van github.com/google/skills met de officiele Google BigQuery-skills als losse plugins."},
   "plugins": [
-    {
-      "name": "google-bigquery-skills",
-      "source": "./",
-      "strict": false,
-      "description": "Officiele Google-skills voor BigQuery: basics (dataset, tabel, schrijven), optimization, troubleshooting, udfs, observability en bigframes. Bron: github.com/google/skills.",
-      "skills": [
-        "./skills/cloud/bigquery-basics",
-        "./skills/cloud/bigquery-optimization",
-        "./skills/cloud/bigquery-troubleshooting",
-        "./skills/cloud/bigquery-udfs",
-        "./skills/cloud/bigquery-observability",
-        "./skills/cloud/bigquery-bigframes"
-      ]
-    }
+    {"name": "bigquery-basics", "source": "./skills/cloud/bigquery-basics", "description": "Officiele Google-skill: BigQuery basics (dataset, tabel, schrijven, queries). Bron: github.com/google/skills."},
+    {"name": "bigquery-optimization", "source": "./skills/cloud/bigquery-optimization", "description": "Officiele Google-skill: BigQuery-queries en kosten optimaliseren. Bron: github.com/google/skills."},
+    {"name": "bigquery-troubleshooting", "source": "./skills/cloud/bigquery-troubleshooting", "description": "Officiele Google-skill: BigQuery-problemen oplossen. Bron: github.com/google/skills."},
+    {"name": "bigquery-udfs", "source": "./skills/cloud/bigquery-udfs", "description": "Officiele Google-skill: eigen functies (UDF) in BigQuery. Bron: github.com/google/skills."},
+    {"name": "bigquery-observability", "source": "./skills/cloud/bigquery-observability", "description": "Officiele Google-skill: BigQuery bewaken en meten. Bron: github.com/google/skills."},
+    {"name": "bigquery-bigframes", "source": "./skills/cloud/bigquery-bigframes", "description": "Officiele Google-skill: BigQuery DataFrames (Python). Bron: github.com/google/skills."}
   ]
 }
